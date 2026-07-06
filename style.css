@@ -1,33 +1,36 @@
 img{
-     width: 20%;
-     margin-left: 610;
-     border: 10px dotted rgb(43, 0, 225);
+     background-color: rgb(41, 0, 225)
 }
-.img_corpo
- { 
-    width: 20%;
-     margin-left: 610;
-      border: 10px dotted rgb(43, 0, 225);
+h1{ 
+    color:beige;
+    font-size: 60px;
+    text-align: center;
  }
-    .img_perna{
-    width: 20%;
-    margin-left: 610;
-    border: 10px dotted rgb(43, 0, 225);
+p{
+    color: rgb(43, 0, 225)
+    font-side: 30px;
+    text-aling: center;
 }
-
-{ 
+img{ 
     width: 20%;
     margin-left: 610;
     border: 10px dotted rgb(43, 0, 225);
- } 
-  .img_corpo  { 
+{
+.imghtml}
     width: 20%;
     margin-left: 610; 
     border: 10px dotted rgb(43, 0, 225);
 } 
-    .img_perna 
- {
-    width: 20%;
-    margin-left: 610;
-    border: 10px dotted rgb(43, 0, 225)
+.img_cabecalho{
+    height: 60px;
+    width: 60px;
+    transition: 0.3s;
+ }
+ .img_cabecalho:hover{
+    opacity: 0.8;
+ }
+ header{
+    display:flex;
+    background-color: rgb(41, 0, 225)
+    pa;
  }
